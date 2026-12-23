@@ -1,9 +1,8 @@
 # UnityEditorAI
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/unityeditorai-banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/images/unityeditorai-banner-light.png">
-  <img alt="UnityEditorAI — the penguin turns a speech bubble into scene primitives" src="docs/images/unityeditorai-banner-light.png" width="2170">
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/pengusto-banner-v2-dark.jpg">
+  <img src="readme-assets/pengusto-banner-v2-light.jpg" alt="Penguin banner for UnityEditorAI" width="100%">
 </picture>
 
 <sub>AI-generated concept illustration, not an editor screenshot. <a href="docs/images/ASSETS.md">Asset provenance</a>.</sub>
